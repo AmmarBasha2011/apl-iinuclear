@@ -1,20 +1,20 @@
 {
-  "name": "iinuclear",
-  "package": "iinuclear",
-  "version": "1.0.0",
-  "title": "مكتبة iinuclear — مكتبة iinuclear للغة APL للغة APL",
-  "description": "مكتبة iinuclear للغة APL. كلمات عربية للغة APL تلف حزمة iinuclear.",
-  "entry": "iinuclear_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iinuclear"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iinuclear"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iinuclear"
+ "name": "iinuclear",
+ "package": "iinuclear",
+ "version": "1.0.0",
+ "title": "مكتبة iinuclear للغة APL",
+ "description": "مكتبة iinuclear للغة APL. كلمات عربية للغة APL تلف حزمة iinuclear.",
+ "entry": "iinuclear_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iinuclear"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iinuclear"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iinuclear"
 }
