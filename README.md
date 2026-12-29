@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة iinuclear للغة APL
 
 مكتبة iinuclear للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iinuclear`.
